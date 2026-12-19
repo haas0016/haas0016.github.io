@@ -4,8 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Final-Project</title>
-    <!-- <link rel="stylesheet" href="css/reset.css">
-    <link href="css/main.css" rel="stylesheet" type="text/css"> -->
+    <!-- <link rel="stylesheet" href="css/reset.css"> -->
+    <link href="css/main.css" rel="stylesheet" type="text/css"> 
 </head>
 
 <body>
@@ -19,92 +19,169 @@
             <a href="#contact">Contact</a>
         </p>
         <!-- This is the navagation menu-->
+         <form action="/search" method="GET" role="search" class="search">
+            <input type="search" name="search" placeholder="Search" aria-label="Search through site content" >
+            <button type="submit" class="searchBtn">⌕</button>
+        </form>
     </header>
 
-    <img class="mainBanner" src="images/main-banner.jpg" alt="mainbanner">
-    <h1>Welcome to Three Star Media</h1>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit fugiat quo. Corrupti nihil culpa sit minim provident illum eiusmod similique voluptas voluptatum sunt.</p>
-    <button class="connectBtn">Connect with us ></button>
-    <br>
-     <!-- This is the main banner-->
-    <img class="aboutImg" src="images/about-us.jpg" alt="About us picture">
-    <h2 id="about">About Us</h2>
-    <p class="aboutTxt">
-        Lorem ipsum dolor sit amet consectetur adipiscing elit. Qui sunt rerum occaecat ipsum ad ullamco maxime nam in reprehenderit est aut. Occaecat illum expedita ut et quis minim optio dolor laborum accusamus voluptate ut. Et qui voluptate eos eu cumque et voluptate. 
-        Officia enim temporibus do distinctio officia dolor. Nisi eu qui illum sint qui possimus cillum ipsum dolor et. Similique laborum quo quo possimus facilis est do dolore fuga distinctio et.
-    </p>
+    <div class="mainBanner">
+        <img class="mainBannerImg" src="images/main-banner.jpg" alt="mainbanner">
+
+        <div class="mainBannerContenet">
+            <h1>Welcome to Three Star Media</h1>
+
+            <p>
+                Lorem ipsum dolor sit amet consectetur adipiscing elit fugiat quo. 
+                Corrupti nihil culpa sit minim provident illum eiusmod similique 
+                voluptas voluptatum sunt.
+            </p>
+            
+            <button class="mainBtn">Connect with us ▶</button>
+        </div>
+        <br>
+    </div>
+    <!-- This is the main banner-->
+
+    
+    <div class="about">
+        <img class="aboutImg" src="images/about-us.jpg" alt="About us picture">
+
+        <div class="aboutContenet">
+            <h2 id="about">About Us</h2>
+
+            <p class="aboutTxt">
+                Lorem ipsum dolor sit amet consectetur adipiscing elit. Qui sunt rerum occaecat ipsum ad 
+                ullamco maxime nam in reprehenderit est aut. Occaecat illum expedita ut et quis minim optio dolor 
+                laborum accusamus voluptate ut. Et qui voluptate eos eu cumque et voluptate. 
+                Officia enim temporibus do distinctio officia dolor. Nisi eu qui illum sint qui possimus 
+                cillum ipsum dolor et. Similique laborum quo quo possimus facilis est do dolore fuga 
+                distinctio et.
+            </p>
+
+            <p class="aboutTxt">
+                Lorem ipsum dolor sit amet consectetur adipiscing elit. Qui sunt rerum occaecat ipsum ad 
+                ullamco maxime nam in reprehenderit est aut. Occaecat illum expedita ut et quis minim optio dolor 
+                laborum accusamus voluptate ut. Et qui voluptate eos eu cumque et voluptate. 
+                Officia enim temporibus do distinctio officia dolor. Nisi eu qui illum sint qui possimus 
+            </p>
+        </div>
+
+    </div>
      <!-- This is the about page-->
     <br>
+
     <h2 id="services">Our Services</h2>
+    <div class="services">
 
-    <img class="servicesImg" src="images/digital.jpg" alt="digital transformation images">
-    <h3>Digital Transformation</h3>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
-    <button class="serviceBtn">Digital Plans ></button>
 
-    <img class="servicesImg" src="images/marketing.jpg" alt="marketing image">
-    <h3>Marketing</h3>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
-    <button class="serviceBtn">Marketing Plans ></button>
+        <div class="service">
+            <img class="servicesImg" src="images/digital.jpg" alt="digital transformation images">
+            <h3>Digital Transformation</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. 
+                Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            <button class="serviceBtn">Digital Plans ></button>
+        </div>
 
-    <img class="servicesImg" src="images/video.jpg" alt="video image">
-    <h3>Video Production</h3>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
-    <button class="serviceBtn">Video Plans ></button>
+        <div class="service">
+            <img class="servicesImg" src="images/marketing.jpg" alt="marketing image">
+            <h3>Marketing</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. 
+                Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            <button class="serviceBtn">Marketing Plans ></button>
+        </div>
 
-    <img class="servicesImg" src="images/web.jpg" alt="web image">
-    <h3>Web Development</h3>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
-    <button class="serviceBtn">Web Plans ></button>
+        <div class="service">
+            <img class="servicesImg" src="images/video.jpg" alt="video image">
+            <h3>Video Production</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. 
+                Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            <button class="serviceBtn">Video Plans ></button>
+        </div>
 
-    <img class="servicesImg" src="images/print.jpg" alt="print image">
-    <h3>Print</h3>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
-    <button class="serviceBtn">Print Plans ></button>
+        <div class="service">
+            <img class="servicesImg" src="images/web.jpg" alt="web image">
+            <h3>Web Development</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. 
+                Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+            <button class="serviceBtn">Web Plans ></button>
+        </div>
+
+        <div class="service">
+            <img class="servicesImg" src="images/print.jpg" alt="print image">
+            <h3>Print</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. 
+                Lorem ipsum dolor sit amet consectetur adipiscing elit.
+            </p>
+            <button class="serviceBtn">Print Plans ></button>
+        </div>
+
+    </div>
      <!-- This is the service page-->
 
 
-    <img class="visionPic" src="images/vision.jpg" alt="ourVision">
-    <h3>Our Vision</h3>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
-    <button class="serviceBtn">Learn More ></button>
+    <!-- <img class="visionPic" src="images/vision.jpg" alt="ourVision"> -->
+
+    <div class="vision">
+        <h3>Our Vision</h3>
+        <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+        <button class="visionBtn">Learn More ></button>
+    </div>
      <!-- This is the vision banner-->
 
-
     <h2 id="team">Our Team</h2>
-    <img class="teamImgjohn" src="images/john.jpg" alt="john">
-    <h3>John Doe</h3>
-    <h4>CEO and Co-owner</h4>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+    <div class="team">
+        <div class="john">
+            <img class="teamImgjohn" src="images/john.jpg" alt="john">
+            <div class="teamContent">
+                 <h3>John Doe</h3>
+                <h4>CEO and Co-owner</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                    Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                    Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                </p>
+            </div>
+        </div>
 
-    <img class="teamImgbob" src="images/bob.jpg" alt="bob">
-    <h3>Bob Rite</h3>
-    <h4>CFO and Co-owner</h4>
-    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+        <div class="bob">
+            <img class="teamImgbob" src="images/bob.jpg" alt="bob">
+            <div class="teamContent">
+                <h3>Bob Rite</h3>
+                <h4>CFO and Co-owner</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                    Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                    Lorem ipsum dolor sit amet consectetur adipiscing elit.
+                </p>
+            </div>
+        </div>
+    </div>
+    
     <!-- This is the team page-->
 
 
     <h2 id="contact">Contact Us</h2>
-    <h3>Send us a message</h3>
-    <form action="contact" method="post">
-        <label for="name">Full Name</label><br>
-        <input class="txt" type="text" id="name" name="name"><br>
-        
-        <label for="email">Email</label><br>
-        <input class="txt" type="text" id="email" name="email"><br>
-
-        <label for="msg">Message</label><br>
-        <textarea class="txt" id="msg" name="msg"></textarea><br>
-        <button type="submit">Send</button>
-    </form>
-    <!-- This is the contact form-->
-    <div class="map">
+    <div class="contact">
+        <h3>Send us a message</h3>
         <h3>Location</h3>
-        <iframe class="mapImg" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5607.999691080287!2d-75.76346685361843!3d45.34881538428861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce07d65432b8f7%3A0x4ee63a746e68282c!2sAlgonquin%20College%2C%20Building%20N!5e0!3m2!1sen!2sca!4v1796589640672!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        <form action="contact" method="post">
+                <label for="name">Full Name</label><br>
+                <input class="txt" type="text" id="name" name="name"><br>
+                
+                <label for="email">Email</label><br>
+                <input class="txt" type="text" id="email" name="email"><br>
+
+                <label for="msg">Message</label><br>
+                <textarea class="txt" id="msg" name="msg"></textarea><br>
+                <button type="submit">Send</button>
+            </form>
+            <!-- This is the contact form-->
+            <div class="map">
+                <iframe class="mapImg" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5607.999691080287!2d-75.76346685361843!3d45.34881538428861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce07d65432b8f7%3A0x4ee63a746e68282c!2sAlgonquin%20College%2C%20Building%20N!5e0!3m2!1sen!2sca!4v1796589640672!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
     </div>
     <!-- This is the contact page map-->
     
-    <h3>Hours of operation</h3>
+    <h3 class="tableHeader">Hours of operation</h3>
     <table class="hours">
     <tr class="hoursTable">
         <th>Days</th>
@@ -121,10 +198,10 @@
     </table>
     <!-- This is the hours or operation tabel-->
 
-    <footer>
-    <p>&copy; Copyright Tree Star Media, 2020</p>
-    <p>All images taken from <a href="">Unsplash</a></p>
-</footer>
+    <footer class="footer">
+        <p>&copy; Copyright Tree Star Media, 2020</p>
+        <p>All images taken from <a href="">Unsplash</a></p>
+    </footer>
 <!-- This is the footer-->
 </body>
 
