@@ -161,9 +161,10 @@
 
     <h2 id="contact">Contact Us</h2>
     <div class="contact">
-        <h3>Send us a message</h3>
-        <h3>Location</h3>
+        
+        
         <form action="contact" method="post">
+            <h3 class="contactHeader">Send us a message</h3>
                 <label for="name">Full Name</label><br>
                 <input class="txt" type="text" id="name" name="name"><br>
                 
@@ -175,28 +176,32 @@
                 <button type="submit">Send</button>
             </form>
             <!-- This is the contact form-->
-            <div class="map">
-                <iframe class="mapImg" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5607.999691080287!2d-75.76346685361843!3d45.34881538428861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce07d65432b8f7%3A0x4ee63a746e68282c!2sAlgonquin%20College%2C%20Building%20N!5e0!3m2!1sen!2sca!4v1796589640672!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-            </div>
+        
+        <div class="map">
+            <h3 class="locationHeader">Location</h3>
+            <iframe class="mapImg" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5607.999691080287!2d-75.76346685361843!3d45.34881538428861!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cce07d65432b8f7%3A0x4ee63a746e68282c!2sAlgonquin%20College%2C%20Building%20N!5e0!3m2!1sen!2sca!4v1796589640672!5m2!1sen!2sca" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+
+        <div class="hoursTable">
+            <h3 class="tableHeader">Hours of operation</h3>
+            <table class="hours">
+                <tr class="hoursTable">
+                    <th>Days</th>
+                    <th>Hours</th>
+                </tr>
+                <tr>
+                    <td>Monday - Friday</td>
+                    <td>9am - 6pm</td>
+                </tr>
+                <tr>
+                    <td>Saturday - Sunday</td>
+                    <td>Closed</td>
+                </tr>
+            </table>
+        </div>
+        <!-- This is the hours of operation tabel-->
     </div>
     <!-- This is the contact page map-->
-    
-    <h3 class="tableHeader">Hours of operation</h3>
-    <table class="hours">
-    <tr class="hoursTable">
-        <th>Days</th>
-        <th>Hours</th>
-    </tr>
-    <tr>
-        <td>Monday - Friday</td>
-        <td>9am - 6pm</td>
-    </tr>
-    <tr>
-        <td>Saturday - Sunday</td>
-        <td>Closed</td>
-    </tr>
-    </table>
-    <!-- This is the hours or operation tabel-->
 
     <footer class="footer">
         <p>&copy; Copyright Tree Star Media, 2020</p>

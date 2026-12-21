@@ -111,25 +111,6 @@ font-size: 15px;
 }
 /* This is the about page */
 
-.tableHeader{
-    font-size: 20px;
-}
-
-table{
-    border-collapse: collapse;
-    width: 100%;
-}
-
-th{
-    background-color: #fbde95;
-}
-
-th, td{
-    border: solid black 1px;
-    padding: 5px;
-}
-/* This is the table below the contact form */
-
 #services{
     font-size: 35px;
 }
@@ -239,11 +220,16 @@ th, td{
     width: 50%;
     object-fit: cover;
 }
-/* This is the team page */
+/* MARK: This is the team page */
 
 .contact{
     display: grid;
     grid-template-columns: 1fr 1fr;
+}
+
+.contactHeader, .locationHeader{
+    font-size: 25px;
+    font-family: sans-serif;
 }
 
 .map{
@@ -281,12 +267,27 @@ form{
     font-size: 30px;
     font-family: sans-serif;
 }
-
-.contact h3{
-    font-size: 25px;
-    font-family: sans-serif;
-}
 /* This is the contact form */
+
+.tableHeader{
+    font-size: 20px;
+}
+
+table{
+    border-collapse: collapse;
+    width: 200%;
+    
+}
+
+th{
+    background-color: #fbde95;
+}
+
+th, td{
+    border: solid black 1px;
+    padding: 15px;
+}
+/* This is the table below the contact form */
 
 footer{
         background-color: rgb(34, 34, 34);
@@ -301,7 +302,8 @@ footer{
 
 /* This is for desktop screens */
 
-@media screen and (max-width:600px){
+/* MARK: Phone Screen */
+@media screen and (max-width:1050px){
 
     header {
         display: flex;
@@ -312,10 +314,7 @@ footer{
     }
 
     .logo{
-        padding: 15px;
-        padding-left: 15px;
-        padding-top: 15px;
-        width: 115px;
+        display: none;
     }
 
     .nav{
@@ -340,6 +339,7 @@ footer{
     .nav > a:hover{
         color: black;
         background-color: #c68d00;
+        background: #c68d00 url("../images/logo.png") no-repeat left top;
         padding-top: 180px;
     }
     /* This styles the navagation bar */
@@ -359,5 +359,212 @@ footer{
         font-size: 20px;
     }
     /* This styles the search bar */
-    
+
+    .mainBanner{
+        display: flex;
+        align-items: center;
+        position: relative;
+        height: 380px;
+    }
+
+    .mainBannerImg{
+        position: absolute;
+        width: 100%;
+        height: 100%;
+    }
+
+    .mainBannerContenet{
+        background-color: rgba(0, 0, 0, 57%);
+        color: white;
+        font-family: sans-serif;
+        position: relative;
+        padding: 10px;
+        margin: 0;
+        width: 100%;
+    }
+
+    .mainBtn{
+        background-color: #c68d00;
+        padding: 20px;
+        border: none;
+        font-size: 13px;
+    }
+
+    .mainBannerContenet h1{
+        font-size: 35px;
+    }
+
+    .mainBannerContenet p{
+        font-size: 10px;
+    }
+    /* This is the main banner */
+
+    .about{
+        display: flex;
+        background-color: #fbde95;
+        flex-direction: column;
+    }
+
+    .aboutImg{
+        padding: 10px;
+        width: 335px;
+    }
+
+    .about p{
+        font-size: 10px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    #about{
+        font-size: 30px;
+        padding-left: 10px;
+    }
+    /* This is the about page */
+
+    #services{
+    font-size: 35px;
+    }
+
+    .services{
+        padding: 10px;
+        display: grid;
+        gap: 10px;
+        grid-template-columns: 1fr;
+    }
+
+    .service{
+        background-color: #fbde95;
+        padding: 10px;
+    }
+
+    .service h3{
+        font-size: 25px;
+    }
+
+    .service:nth-child(1),
+    .service:nth-child(2),
+    .service:nth-child(3),
+    .service:nth-child(4),
+    .service:nth-child(5) {
+        grid-column: span 5;
+    }
+
+    .serviceBtn{
+        background-color: black;
+        color: white;
+        font-family: sans-serif;
+        font-size: 15px;
+        width: 115px;
+        height: 70px;
+    }
+
+    .servicesImg {
+        width: 100%;
+        height: auto;
+    }
+    /* This is the services page */
+
+    .vision{
+        background: url(../images/vision.jpg);
+        background-size: cover;
+        background-position: center;
+        padding: 5px;
+        color: white;
+    }
+
+    .vision h3{
+        font-size: 25px;
+    }
+
+    .visionBtn{
+        background-color: black;
+        border: solid,#c68d00, 1px;
+        color: white;
+        padding: 25px;
+        font-size: 15px;
+    }
+    /* This is the vision banner */
+
+    .team h3{
+        font-size: 30px;
+    }
+
+    .team h4 {
+        border-bottom: 2px solid #c68d00;
+    }
+
+    #team{
+        font-size: 30px;
+    }
+
+    .teamContent{
+        width: 100%;
+        padding: 10px;
+        box-sizing: border-box;
+    }
+
+    .john, .bob {
+            display: flex;
+            flex-direction: column;
+            width: 100%;
+        }
+
+        .teamImgjohn, .teamImgbob {
+            width: 100%;
+        }
+    /* This is the team page */
+
+    .contact{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .contact input {
+        width: 100%;
+        height: 25px;
+        margin-bottom: 8px;
+        box-sizing: border-box;
+    }
+
+    .contact textarea{
+        width: 100%;
+        height: 100px;
+        margin-bottom: 10px;
+        box-sizing: border-box;
+    }
+    /* This is the contact form */
+
+    .map{
+        width: 100%;
+        grid-column: 1;
+        grid-row: 3;
+    }
+    /* This is the map for the contact form */
+
+    .tableHeader{
+        font-size: 20px;
+    }
+
+    table{
+        grid-column: 1;
+        grid-row: 2;
+        border-collapse: collapse;
+        width: 100%;
+    }
+
+    th{
+        background-color: #fbde95;
+    }
+
+    th, td{
+        border: solid black 1px;
+        padding: 5px;
+    }
+    /* This is the table below the contact form */
 }
