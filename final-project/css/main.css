@@ -220,7 +220,7 @@ font-size: 15px;
     width: 50%;
     object-fit: cover;
 }
-/* MARK: This is the team page */
+/* This is the team page */
 
 .contact{
     display: grid;
@@ -342,14 +342,22 @@ footer{
         background: #c68d00 url("../images/logo.png") no-repeat left top;
         padding-top: 180px;
     }
+
     /* This styles the navagation bar */
 
     .search{
         display: flex;
         box-sizing: border-box;
         height: 50px;
-        margin-right: 0px;
+        margin-right: 0;
         width: 100%;
+    }
+
+    .search input {
+        flex: 1;
+        min-width: 0;
+        box-sizing: border-box;
+        padding: 15px;
     }
 
     .searchBtn{
@@ -357,6 +365,7 @@ footer{
         background-color: transparent;
         border: #c68d00 solid 2px;
         font-size: 20px;
+        padding: 15px;
     }
     /* This styles the search bar */
 
